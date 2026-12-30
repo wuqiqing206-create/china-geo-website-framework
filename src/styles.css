@@ -1,0 +1,67 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  color: #1f2937;
+  background: #f8fafc;
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.hero {
+  padding: 2rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0f3d6e, #1d6fa5);
+  color: #fff;
+}
+
+.eyebrow { margin: 0 0 .5rem; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+.hero h1 { margin: 0 0 .5rem; font-size: 2rem; }
+.subtitle { margin: 0; opacity: .92; }
+.subtitle code { background: rgba(255, 255, 255, .18); padding: .1rem .35rem; border-radius: 4px; }
+
+section { margin-top: 2.5rem; }
+h2 { font-size: 1.25rem; margin: 0 0 1rem; }
+
+.province-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: .85rem;
+}
+
+.province-card {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.province-code {
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: #1d6fa5;
+}
+
+.province-meta { font-size: .82rem; color: #64748b; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #e2e8f0;
+  font-size: .82rem;
+  color: #64748b;
+}
